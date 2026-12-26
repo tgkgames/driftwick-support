@@ -1,0 +1,6 @@
+---
+---
+@import "{{ site.theme }}";
+
+/* Players have no use for the repository button and the "maintained by" line. */
+.page-header .btn, .site-footer { display: none; }

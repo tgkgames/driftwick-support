@@ -11,7 +11,7 @@ Driftwick, by TGK Games, has **no accounts**. Your progress is on your own devic
 2. Tap **Delete my data**.
 3. Tap **Delete** to confirm.
 
-This removes your progress, items, player name and settings, the list of what you got in the shop, the game's own spare copy, and the technical values from the game engine. It happens at once and cannot be undone. The game then starts again as if you had just installed it.
+This removes your progress, items, player name and settings, the list of what you got in the shop, the game's own spare copy, and the session values kept by the game engine, which makes new ones the next time you play. It happens at once and cannot be undone. The game then starts again as if you had just installed it.
 
 ## Without the game
 
