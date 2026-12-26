@@ -3,7 +3,7 @@ title: Delete your Driftwick data
 ---
 [Support](./) · [Privacy policy](privacy.html) · [Terms of service](terms.html) · [Delete my data](delete-data.html)
 
-Driftwick, by TGK Games, has **no accounts**. Your progress is on your own device and we have no copy of it, so you can delete everything yourself, right away.
+Your progress in Driftwick, by TGK Games, is on your own device. If you signed in to Google Play Games, it is in your own Google account too. We have no copy of it, so you can delete everything yourself, right away.
 
 ## In the game
 
@@ -12,6 +12,10 @@ Driftwick, by TGK Games, has **no accounts**. Your progress is on your own devic
 3. Tap **Delete** to confirm.
 
 This removes your progress, items, player name and settings, the list of what you bought, the game's own spare copy, and the random ID and session numbers kept by the game engine, which can make new ones the next time you play. It happens at once and cannot be undone. The game then starts again as if you had just installed it.
+
+If you are signed in to Google Play Games, it also removes the progress saved in your Google account. You need to be online for that. If you saved your progress there before but are signed out now, sign in first, or use one of the ways [below](#the-progress-saved-in-your-google-account).
+
+Do you play on more than one device? Do this on each of them. A device that still has your progress saves it to your Google account again the next time you play there while signed in.
 
 Three things stay, because they are not in the game's own files:
 
@@ -23,7 +27,17 @@ Three things stay, because they are not in the game's own files:
 
 Uninstall Driftwick, or open your phone's **Settings**, choose **Apps**, then **Driftwick**, then **Storage**, and clear the storage. The names can differ a little per phone.
 
-## The backup in your Google account
+## The progress saved in your Google account
+
+You can also delete this without the game:
+
+1. Open [your Play Games profile](https://play.google.com/games/profile).
+2. Under **Your data**, choose **Delete Play Games account & data**.
+3. Under **Delete individual game data**, find Driftwick and choose **Delete**.
+
+[Google's help page](https://support.google.com/googleplay/answer/9130646) also shows the steps in the Play Store app, and how to delete your whole Play Games profile.
+
+## The backup made by your phone
 
 If backup is switched on, your phone can still have a copy in your own Google account. We cannot reach it, but you can:
 

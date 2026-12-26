@@ -20,7 +20,9 @@ You may install and play Driftwick on devices you own or control, for your own e
 
 ## Your progress
 
-Your progress is saved on your device only. That includes the moonglass and other items you bought. We have no copy, so we cannot restore it if you lose your device, delete your data or remove the game. See the [privacy policy](privacy.html) for backups made by your phone.
+Your progress is saved on your device. That includes the moonglass and other items you bought. If you sign in to Google Play Games, the game also saves it in your own Google account, and you can carry on with it on another device. We have no copy ourselves, so we cannot restore it for you. If you do not sign in, your progress can be lost when you lose your device, delete your data or remove the game. See the [privacy policy](privacy.html) for what is saved, and for backups made by your phone.
+
+If two devices hold different progress, the game asks you which one to keep. The other one is then replaced.
 
 ## Coins and items in the game
 

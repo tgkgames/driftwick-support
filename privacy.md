@@ -5,7 +5,7 @@ title: Driftwick privacy policy
 
 In effect from 26 December 2026.
 
-**In short:** Driftwick has no accounts, and your progress stays on your device. The game shows ads from Google AdMob, and Google Play handles purchases. Google receives data for both. The game itself sends nothing to us.
+**In short:** Your progress stays on your device. If you sign in to Google Play Games, it is also saved in your own Google account. The game shows ads from Google AdMob, and Google Play handles purchases. Google receives data for all three. The game itself sends nothing to us.
 
 ## Who we are
 
@@ -18,9 +18,22 @@ Driftwick (Android app `com.tgkgames.driftwick`) is made by TGK Games in Spain. 
 - Your settings, such as sound and calm motion.
 - A list of what you bought, with the order codes from Google Play, so that you get everything once.
 - Your answer to the question about ads, if you were asked.
+- Your player ID from Google Play Games, if you signed in, so that the game does not mix up two players on one device.
 - Technical values from Unity, the engine the game is built with, such as a random ID, a session number and a session count.
 
 This stays on your device until you delete it or remove the game. We cannot see it.
+
+## Signing in to Google Play Games
+
+Signing in is optional, and the whole game works without it. We do not make an account for you: you use the one you have with Google.
+
+**When the game starts,** Google's software in the game checks whether you are signed in to Google Play Games on this device. If you agreed to that before, it signs you in by itself. Google receives data for this, such as your player ID, how the software is used and technical data such as errors.
+
+**When you are signed in,** the game saves a copy of your progress in your own Google account, together with a fixed picture of the game. That is everything on the list above, apart from your answer about ads and the technical values from Unity. It goes from your device straight to Google and is encrypted on the way. The game uses it only to bring your progress to a new or second device. We have no access to it, and it is not used for ads.
+
+The game shows your Play Games name in **Settings**. It does not send that name to us or to anyone else.
+
+We use this data to give you what you ask for when you sign in. Google decides for itself how it handles the data it receives, under [its own privacy policy](https://policies.google.com/privacy). You can see and delete what is there in [your Play Games profile](https://play.google.com/games/profile) or [your Google account](https://myaccount.google.com).
 
 ## Backups made by your phone
 
@@ -57,6 +70,8 @@ The game itself sends us nothing. This is what we do get:
 
 **From Google Play.** Google gives us totals, such as the number of installs, and crash reports from people who share them with app makers. These do not tell us who you are. If you write a public review, we can see the name you show there.
 
+**From Google Play Games.** Google gives us totals, such as how many players signed in. These do not tell us who you are, and they do not show us your progress.
+
 **From AdMob.** Google gives us totals, such as how many ads were shown and what they earned. These do not tell us who you are.
 
 **On this website.** These pages are hosted by GitHub, which records visitors' IP addresses for security. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We do not use cookies or visitor statistics.
@@ -69,7 +84,7 @@ The Android version has permission to vibrate the phone, to use the internet and
 
 ## Security
 
-Your progress is kept in the game's own folder on your device. What Google receives for ads and purchases is encrypted on the way. Emails to us are kept in an encrypted mailbox that only TGK Games uses.
+Your progress is kept in the game's own folder on your device. What Google receives for ads, purchases and saved progress is encrypted on the way. Emails to us are kept in an encrypted mailbox that only TGK Games uses.
 
 ## Children
 

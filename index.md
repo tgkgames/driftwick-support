@@ -13,7 +13,9 @@ In the game, open **Settings** (the gear at the top right) and tap **Contact sup
 
 ### My progress is gone
 
-Your progress is saved on your device. We have no copy, so we cannot bring it back. If your phone makes backups, Android may restore your progress when you install the game again from Google Play.
+Did you sign in to Google Play Games before? Then sign in again with the same Google account: open **Settings** (the gear at the top right) and tap **Sign in to Play Games**. Your progress comes back while you are online.
+
+If you never signed in, your progress was only on your device. We have no copy, so we cannot bring it back. If your phone makes backups, Android may restore it when you install the game again from Google Play.
 
 ### I paid, but did not get my pack
 
@@ -25,7 +27,15 @@ Open the game while you are online and wait a minute. Google Play then offers th
 
 ### Can I play on two devices?
 
-Yes, but each device keeps its own progress.
+Yes. Sign in to Google Play Games with the same Google account on both, and your progress travels along. Go online on the first device before you change to the second one. If both have progress that the other one misses, the game asks which one you want to keep.
+
+### How do I save my progress?
+
+Tap **Sign in** on the home screen, or open **Settings** and tap **Sign in to Play Games**. From then on the game saves by itself, about once a minute while you make progress. **Settings** shows whether everything is saved.
+
+### How do I sign out?
+
+Google handles that, so there is no button for it in the game. Open your phone's **Settings**, then **Google**, **All services**, **Play Games**, **Sign in account**. There you can choose another account or sign out of your games. [Google's help page](https://support.google.com/googleplay/answer/3129346) shows the steps.
 
 ### The game moves too much for me
 
