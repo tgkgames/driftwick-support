@@ -17,7 +17,7 @@ Driftwick (Android app `com.tgkgames.driftwick`) is made by TGK Games in Spain. 
 - The player name you type in, if you change the standard one.
 - Your settings, such as sound and calm motion.
 - A list of what you got in the game's shop.
-- Technical values from Unity, the engine the game is built with, such as a session number and a session count.
+- Technical values from Unity, the engine the game is built with, such as a random ID, a session number and a session count.
 
 This stays on your device until you delete it or remove the game. We cannot see it.
 
