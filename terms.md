@@ -20,7 +20,7 @@ You may install and play Driftwick on devices you own or control, for your own e
 
 ## Your progress
 
-Your progress is saved on your device only. We have no copy, so we cannot restore it if you lose your device, delete your data or remove the game. See the [privacy policy](privacy.html) for backups made by your phone.
+Your progress is saved on your device only. That includes the moonglass and other items you bought. We have no copy, so we cannot restore it if you lose your device, delete your data or remove the game. See the [privacy policy](privacy.html) for backups made by your phone.
 
 ## Coins and items in the game
 
@@ -28,7 +28,16 @@ Brass, moonglass, ribbons, boosters and other items exist only inside the game. 
 
 ## Purchases and ads
 
-This version takes no payments and uses no ad network. If we add purchases, you see the full price before you buy, and Google Play handles the payment. Google Play's refund rules then apply, together with your legal rights. In the European Union you normally have 14 days to change your mind about an online purchase. For digital items that right can end once you have asked to receive them immediately and agreed to lose it.
+Driftwick is free to play. You can buy packs in the store of the game. You see the full price before you buy, and Google Play handles the payment. If you are under 18, ask a parent or guardian before you buy anything.
+
+- **Quiet Skies** takes away the ads between levels for good. Videos that you choose to watch for a reward stay.
+- **The gilded column of the Almanac** is open until the season ends. The Almanac shows when that is.
+- **Quiet Skies and the starter kit** can be bought once. After you reinstall the game, **Restore purchases** in **Settings** brings back Quiet Skies. It does not hand out the items in the packs again.
+- **All other packs** are used up when you get them, and you can buy them again.
+
+The game shows ads from Google AdMob. The [privacy policy](privacy.html) explains what Google receives and how you choose.
+
+Google Play's refund rules apply to purchases, together with your legal rights. In the European Union you normally have 14 days to change your mind about an online purchase. For digital items that right can end once you have asked to receive them immediately and agreed to lose it.
 
 ## Who owns the game
 

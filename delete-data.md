@@ -11,7 +11,13 @@ Driftwick, by TGK Games, has **no accounts**. Your progress is on your own devic
 2. Tap **Delete my data**.
 3. Tap **Delete** to confirm.
 
-This removes your progress, items, player name and settings, the list of what you got in the shop, the game's own spare copy, and the random ID and session numbers kept by the game engine, which can make new ones the next time you play. It happens at once and cannot be undone. The game then starts again as if you had just installed it.
+This removes your progress, items, player name and settings, the list of what you bought, the game's own spare copy, and the random ID and session numbers kept by the game engine, which can make new ones the next time you play. It happens at once and cannot be undone. The game then starts again as if you had just installed it.
+
+Three things stay, because they are not in the game's own files:
+
+- **Your purchases** are listed in your Google account. Quiet Skies, which takes away the ads between levels, comes back by itself. Moonglass and items do not.
+- **Your answer about ads.** Change it in **Settings**, under **Ad choices**.
+- **What Google received to show ads.** See below.
 
 ## Without the game
 
@@ -25,6 +31,10 @@ If backup is switched on, your phone can still have a copy in your own Google ac
 - **Or switch off backup** in your phone's settings, usually under **Google**, then **Backup**. This affects the backup of your other apps too.
 
 If you only uninstall the game, Android can bring your old progress back when you install it again.
+
+## What Google received for ads
+
+We cannot see or delete this data, but you can cut the link to your phone. Open your phone's settings, choose **Google** or **Privacy**, then **Ads**, and tap **Delete advertising ID**. The names can differ a little per phone. For the rest, use [your Google account](https://myaccount.google.com/data-and-privacy). The [privacy policy](privacy.html) explains what Google receives.
 
 ## Emails you sent us
 

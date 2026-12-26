@@ -15,6 +15,14 @@ In the game, open **Settings** (the gear at the top right) and tap **Contact sup
 
 Your progress is saved on your device. We have no copy, so we cannot bring it back. If your phone makes backups, Android may restore your progress when you install the game again from Google Play.
 
+### I paid, but did not get my pack
+
+Open the game while you are online and wait a minute. Google Play then offers the purchase again, and the game hands it out. Some ways to pay, such as cash in a shop, take longer. Still nothing after a day? Write to us with the order number from Google Play's receipt.
+
+### How do I stop the ads?
+
+**Quiet Skies** in the store takes away the ads between levels. Videos for a reward only play when you tap them.
+
 ### Can I play on two devices?
 
 Yes, but each device keeps its own progress.
@@ -26,6 +34,10 @@ Open **Settings** and turn on **Calm motion**. The shaking and swaying stop, and
 ### How do I start over, or delete everything?
 
 See [Delete my data](delete-data.html).
+
+### How do I get my money back?
+
+Google Play handles payments and refunds. Ask for one on [Google Play's refund page](https://support.google.com/googleplay/answer/2479637), or write to us.
 
 ### Something looks wrong or the game stops
 
